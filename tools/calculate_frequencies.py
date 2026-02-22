@@ -119,6 +119,8 @@ def print_json_format(frequencies):
     """
     import json
     
+import utils.transport
+import utils.session
     print("\n" + "="*60)
     print("JSON FORMAT")
     print("="*60)
